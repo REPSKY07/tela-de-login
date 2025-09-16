@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - CursosPro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 class="logo">Cursos<span style="color:#4caf50">Pro</span></h1>
+    <h2>Entrar na sua conta</h2>
+    <p>Digite seus dados de acesso para entrar na plataforma.</p>
+
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Seu e-mail" required />
+      <input type="password" id="password" placeholder="Sua senha" required />
+      <button type="submit">ENTRAR</button>
+    </form>
+
+    <p class="forgot"><a href="esqueci-senha.html">Esqueceu sua senha?</a></p>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+
+      // Login fictício
+      if (email === "aluno@exemplo.com" && password === "1234") {
+        window.location.href = "aluno.html";
+      } else {
+        alert("E-mail ou senha incorretos.");
+      }
+    });
+  </script>
+</body>
+</html>
